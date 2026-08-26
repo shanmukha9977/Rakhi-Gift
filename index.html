@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Cherry ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff0f6, #ffe0eb, #fff4df);
+    color: #5b2438;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 700px;
+    margin: auto;
+    padding: 45px 15px;
+}
+
+.rakhi {
+    font-size: 75px;
+    animation: float 2s infinite ease-in-out;
+}
+
+h1 {
+    color: #c2185b;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.subtitle {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.9);
+    padding: 30px 20px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(100,30,60,0.18);
+}
+
+.gift {
+    font-size: 110px;
+    cursor: pointer;
+    margin: 20px;
+    animation: giftFloat 1.5s infinite;
+}
+
+.gift:hover {
+    transform: scale(1.1);
+}
+
+.tap {
+    font-size: 18px;
+}
+
+.message {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+.message h2 {
+    color: #c2185b;
+    margin: 15px 0;
+}
+
+.message p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.name {
+    font-size: 28px;
+    color: #ad1457;
+    font-weight: bold;
+}
+
+.photo {
+    width: 200px;
+    height: 200px;
+    margin: 25px auto;
+    border-radius: 20px;
+    border: 5px solid #f8bbd0;
+    background: #fff7fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+.photos {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.photos img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid #f8bbd0;
+    box-shadow: 0 8px 20px rgba(100, 30, 60, 0.18);
+    transition: transform 0.4s ease;
+}
+
+.photos img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+@media (max-width: 500px) {
+    .photos img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+button {
+    margin-top: 25px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #c2185b;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(194,24,91,0.3);
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.secret {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff0f5;
+    border-radius: 18px;
+    animation: appear 1s ease;
+}
+
+.secret p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.heart {
+    position: fixed;
+    top: -40px;
+    font-size: 25px;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 17px;
+    color: #8e4059;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes giftFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fall {
+    from {
+        transform: translateY(-40px) rotate(0deg);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 500px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .message p {
+        font-size: 17px;
+    }
+
+    .gift {
+        font-size: 85px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="rakhi">🪢</div>
+
+    <h1>Happy Raksha Bandhan ❤️</h1>
+
+    <p class="subtitle">
+        A little surprise made especially for you...
+    </p>
+
+    <div class="card">
+
+        <div class="name">
+            Suhas Prince ❤️
+        </div>
+
+        <div class="gift" id="gift">
+            🎁
+        </div>
+
+        <p class="tap">
+            Tap the gift to open your surprise ✨
+        </p>
+
+        <div class="message" id="message">
+
+            <h2>Dear Cherry 🥰</h2>
+
+            <div class="photos">
+
+    <img src="cherry.jpg" alt="A special memory with Cherry">
+
+    <img src="cherry1.jpg" alt="Another special memory with Cherry">
+
+</div>
+
+            <p>
+                You are not just my brother...
+                you are my <b>Cherry</b> ❤️
+            </p>
+
+            <br>
+
+            <p>
+                We may fight, tease each other,
+                annoy each other and sometimes
+                pretend that we don't care...
+                😂
+            </p>
+
+            <br>
+
+            <p>
+                But deep down, you will always be
+                one of the most special people in my life.
+            </p>
+
+            <br>
+
+            <p>
+                Thank you for being my brother,
+                my partner in countless memories,
+                and someone I can always call family. ❤️
+            </p>
+
+            <br>
+
+            <h2>
+                Happy Raksha Bandhan, Cherry! 🪢❤️
+            </h2>
+
+            <p>
+                No matter where life takes us,
+                I'll always be your sister.
+            </p>
+
+            <button id="secretButton">
+                🎀 Open One More Surprise
+            </button>
+
+            <div class="secret" id="secret">
+
+                <p>
+                    🌸 <b>Cherry, listen carefully...</b> 🌸
+                </p>
+
+                <br>
+
+                <p>
+                    You are stuck with me forever! 😂❤️
+                </p>
+
+                <br>
+
+                <p>
+                    No returns.  
+                    No exchanges.  
+                    No cancellation. 😌
+                </p>
+
+                <br>
+
+                <p>
+                    Because you're my brother,
+                    and I'll always love you. ❤️
+                </p>
+
+                <br>
+
+                <p>
+                    — With lots and lots of love,
+                </p>
+
+                <h2>
+                    Your Sister<br>
+                    Shanmukha Priya ❤️
+                </h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with ❤️ specially for Cherry
+    </div>
+
+</div>
+
+<script>
+
+const gift = document.getElementById("gift");
+const message = document.getElementById("message");
+const secretButton = document.getElementById("secretButton");
+const secret = document.getElementById("secret");
+
+gift.addEventListener("click", function() {
+
+    message.style.display = "block";
+
+    createHearts(30);
+
+    setTimeout(function() {
+        message.scrollIntoView({
+            behavior: "smooth"
+        });
+    }, 200);
+
+});
+
+secretButton.addEventListener("click", function() {
+
+    secret.style.display = "block";
+
+    createHearts(40);
+
+    secretButton.innerText = "❤️ Surprise Opened!";
+
+});
+
+function createHearts(number) {
+
+    const symbols = ["❤️", "💕", "💖", "💗", "✨", "🌸"];
+
+    for (let i = 0; i < number; i++) {
+
+        const heart = document.createElement("div");
+
+        heart.className = "heart";
+
+        heart.innerText =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        heart.style.left =
+            Math.random() * 100 + "vw";
+
+        heart.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(function() {
+            heart.remove();
+        }, 5500);
+    }
+}
+
+</script>
+
+</body>
+</html>
